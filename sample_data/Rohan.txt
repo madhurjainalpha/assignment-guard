@@ -1,0 +1,3 @@
+Supervised learning uses labeled datasets to train algorithms that classify data or predict outcomes accurately. Common examples include spam detection, medical diagnosis, and house price prediction.
+
+Beyond traditional machine learning, deep learning uses multi-layered artificial neural networks to process unstructured inputs such as images, audio, and natural language. Convolutional neural networks excel at computer vision tasks, while transformers have revolutionized modern language modeling and document understanding.

@@ -1,0 +1,7 @@
+Cloud   computing   delivers   on-demand   computing   services   over   the   internet,
+
+
+including servers, storage, databases, networking, and software. Organizations use cloud platforms to scale resources dynamically and pay only for what they consume rather than maintaining expensive physical data centers.
+
+
+Infrastructure as a Service provides virtualized hardware, Platform as a Service supports application deployment, and Software as a Service delivers ready-to-use applications directly through a web browser.

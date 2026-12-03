@@ -1,0 +1,3 @@
+Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It focuses on developing algorithms that can access data, identify patterns, and make decisions with minimal human intervention.
+
+Supervised learning uses labeled datasets to train algorithms that classify data or predict outcomes accurately. Common examples include email spam filtering, medical diagnosis, and stock price forecasting. Reinforcement learning trains agents through rewards and penalties in dynamic environments.
